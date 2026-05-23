@@ -1,0 +1,247 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  display: flex;
+}
+
+
+.sidebar {
+  width: 250px;
+  min-height: 100vh;
+  background-color: #1e293b; 
+  color: #fff;
+  padding: 20px;
+   display: flex;
+  flex-direction: column;
+}
+
+
+.sidebar h1 {
+  font-size: 20px;
+  margin-bottom: 30px;
+  text-align: center;
+  font-family: cursive;
+  border: #2563eb 6px groove;
+  padding: 0.9rem 0.2rem;
+  border-radius: 1.5rem;
+  box-shadow: #1e293b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-style: italic;
+}
+
+.menu div ,.project-item{
+  padding: 12px 15px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  transition: background-color 0.2s ease;
+}
+
+.menu div:hover {
+  background-color: #2563eb;
+}
+.project-item:hover{
+  color: #d9daa2;
+  font-size: larger;
+  
+}
+
+.project {
+  padding: 12px 15px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+ 
+}
+.add-project{
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border:dotted;
+  border-radius: 10px;
+  padding: 12px 15px;
+  cursor: pointer;
+  gap:5px;
+  background-color:#55585c;
+  align-self: flex-end;
+
+}
+.project-list {
+  margin-top: 0.8rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  padding: 0 5px;
+}
+
+<<<<<<< HEAD
+.dialog1,.dialog2{
+=======
+.dialog1{
+>>>>>>> main
+  margin:auto;
+  border:none;
+  border-radius: 20px;
+  padding: 20px;
+  
+}
+<<<<<<< HEAD
+.dialog1 form ,.dialog2 form{
+=======
+.dialog1 form{
+>>>>>>> main
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  align-items: center;
+  justify-content:space-evenly;
+}
+<<<<<<< HEAD
+.dialog1 input ,.dialog2 input,.dialog2 select{
+  width:100%;
+=======
+.dialog1 input {
+  width: 100%;
+>>>>>>> main
+  padding: 0.7rem 0.9rem;
+  border-radius: 0.6rem;
+  font-size: 1rem;
+}
+<<<<<<< HEAD
+.dialog2 input{
+  justify-content: center;
+  align-items: center;
+}
+=======
+>>>>>>> main
+.Submit,.close{
+  background-color: #2563eb;
+  cursor:pointer;
+  font-size: 20px;
+  color: white;
+  width: fit-content;
+  padding: 0.5rem 1rem;
+  border:none;
+  border-radius:5px;
+}
+.close{
+  background-color: red;
+  margin-left: 10px;
+}
+
+.main-content {
+    display: flex;
+    flex-direction: column;
+    flex: 1; 
+    position: relative; 
+}
+.add-task{
+      position: fixed;
+    bottom: 2rem;  
+    right: 2rem;   
+    background-color: rgb(150, 98, 8);
+    color: white;
+    font-size: 50px;
+    border-radius: 50%;  
+    width: 60px;          
+    height: 60px;
+    display: flex;       
+    align-items: center;  
+    justify-content: center; 
+    cursor: pointer;      
+    /* box-shadow: 0 4px 6px rgba(0,0,0,0.3);  */
+}
+<<<<<<< HEAD
+
+/* Tasks container */
+.tasks {
+    width: 100%;
+    max-width: 500px;
+    margin: 15px auto;
+    padding: 10px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Individual compact task item */
+.task-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 6px 10px;
+    margin-bottom: 24px;
+    background-color: #fff;
+    border-radius: 6px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+    font-size: 0.85rem;
+    transition: transform 0.15s, box-shadow 0.15s;
+}
+
+/* Hover effect */
+.task-item:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 3px 6px rgba(0,0,0,0.12);
+}
+
+/* Task text */
+.task-item span {
+    margin: 0 4px;
+}
+
+/* Completed task style
+.task-item.completed {
+    text-decoration: line-through;
+    color: #999;
+} */
+
+/* Buttons */
+.task-item button {
+    padding: 3px 6px;
+    font-size: 0.75rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+/* Complete toggle button */
+.task-item button.complete-btn {
+    background-color: #4caf50;
+    color: #fff;
+}
+
+.task-item button.complete-btn:hover {
+    background-color: #45a049;
+}
+
+/* Delete button */
+.task-item button.delete-btn {
+    background-color: #ff4d4d;
+    color: #fff;
+}
+
+.task-item button.delete-btn:hover {
+    background-color: #e60000;
+}
+
+/* Buttons row for compact layout */
+.task-item .button-row {
+    display: flex;
+    gap: 4px;
+}
+=======
+>>>>>>> main
