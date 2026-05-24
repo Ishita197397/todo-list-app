@@ -1,7 +1,4 @@
-<<<<<<< HEAD
 import { saveProjects } from "../data/projectData";
-=======
->>>>>>> main
 export function displayTasks(project) {
   let tasks = document.querySelector(".tasks");
   tasks.innerHTML = "";
@@ -9,7 +6,6 @@ export function displayTasks(project) {
   project.tasks.forEach((task) => {
     const taskDiv = document.createElement("div");
     taskDiv.className = "task-item";
-<<<<<<< HEAD
 
     if (task.completed) {
       taskDiv.style.textDecoration = "line-through";
@@ -60,14 +56,3 @@ export function displayTasks(project) {
 
 
 }
-=======
-    taskDiv.innerText = `${task.title}
-    ${task.description}
-    ${task.dueDate}
-    ${task.priority}
-
-    `;
-    tasks.appendChild(taskDiv);
-  });
-}
->>>>>>> main

@@ -87,46 +87,30 @@
   padding: 0 5px;
 }
 
-<<<<<<< HEAD
 .dialog1,.dialog2{
-=======
-.dialog1{
->>>>>>> main
   margin:auto;
   border:none;
   border-radius: 20px;
   padding: 20px;
   
 }
-<<<<<<< HEAD
 .dialog1 form ,.dialog2 form{
-=======
-.dialog1 form{
->>>>>>> main
   display: flex;
   flex-direction: column;
   gap: 2rem;
   align-items: center;
   justify-content:space-evenly;
 }
-<<<<<<< HEAD
 .dialog1 input ,.dialog2 input,.dialog2 select{
   width:100%;
-=======
-.dialog1 input {
-  width: 100%;
->>>>>>> main
   padding: 0.7rem 0.9rem;
   border-radius: 0.6rem;
   font-size: 1rem;
 }
-<<<<<<< HEAD
 .dialog2 input{
   justify-content: center;
   align-items: center;
 }
-=======
->>>>>>> main
 .Submit,.close{
   background-color: #2563eb;
   cursor:pointer;
@@ -164,7 +148,6 @@
     cursor: pointer;      
     /* box-shadow: 0 4px 6px rgba(0,0,0,0.3);  */
 }
-<<<<<<< HEAD
 
 /* Tasks container */
 .tasks {
@@ -243,5 +226,3 @@
     display: flex;
     gap: 4px;
 }
-=======
->>>>>>> main

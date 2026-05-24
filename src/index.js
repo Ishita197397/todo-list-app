@@ -3,7 +3,7 @@ import { dialog1 } from './components/projectDialog';
 import { dialog2 } from './components/newTaskDialog';
 import { showNewProjectDialog, showNewTaskDialog } from './logic/appLogic';
 import { displayProjects } from './components/projectDisplay';
-
+import './logic/sideBarLogic'
 document.body.appendChild(dialog1);
 document.body.appendChild(dialog2);
 

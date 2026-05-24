@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 import { projects, saveProjects } from "../data/projectData";
 export function displayProjects() {
   const projectList = document.querySelector(".project-list");
@@ -28,17 +27,4 @@ export function displayProjects() {
 
     projectList.appendChild(item);
   });
-=======
-import { projects } from "../data/projectData";
-export function displayProjects(){
-  const projectList = document.querySelector(".project-list");
-    projectList.innerHTML = ""; 
-  projects.forEach((p) => {
-  const item = document.createElement("div");
-  item.className = "project-item";
-  item.innerText = p.name;
-  projectList.appendChild(item);
-});
-
->>>>>>> main
 }
